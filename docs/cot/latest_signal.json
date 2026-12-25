@@ -1,9 +1,9 @@
 {
   "WTI Crude Oil": {
-    "report_date": "2026-12-16",
-    "price": 78.33999633789062,
-    "diff_pct": -3.445981048392291,
-    "percentile": 10.72,
+    "report_date": "2026-12-21",
+    "price": 81.94000244140625,
+    "diff_pct": -3.280057973666849,
+    "percentile": 11.022364217252397,
     "band": "yellow",
     "direction": "specs crowded SHORT vs. hedgers"
   },
@@ -24,58 +24,58 @@
     "direction": "specs near their usual positioning"
   },
   "Gold": {
-    "report_date": "2026-12-16",
-    "price": 3638.800048828125,
-    "diff_pct": 98.25112709096932,
-    "percentile": 76.16000000000001,
-    "band": "yellow",
-    "direction": "specs crowded LONG vs. hedgers"
+    "report_date": "2026-12-21",
+    "price": 3635.89990234375,
+    "diff_pct": 97.65104472941697,
+    "percentile": 74.76038338658148,
+    "band": "green",
+    "direction": "specs near their usual positioning"
   },
   "Silver": {
-    "report_date": "2026-12-16",
-    "price": 41.38100051879883,
-    "diff_pct": 33.24551131928181,
-    "percentile": 21.6,
+    "report_date": "2026-12-21",
+    "price": 41.92499923706055,
+    "diff_pct": 31.00422403280253,
+    "percentile": 18.69009584664537,
     "band": "yellow",
     "direction": "specs crowded SHORT vs. hedgers"
   },
   "Platinum": {
-    "report_date": "2026-12-16",
-    "price": 1258.800048828125,
-    "diff_pct": 5.870521684475173,
-    "percentile": 4.8,
+    "report_date": "2026-12-21",
+    "price": 1316.199951171875,
+    "diff_pct": 5.432143273706645,
+    "percentile": 4.792332268370607,
     "band": "red",
     "direction": "specs crowded SHORT vs. hedgers"
   },
   "Palladium": {
-    "report_date": "2026-12-16",
-    "price": 855.7000122070312,
-    "diff_pct": -85.12622012790307,
-    "percentile": 13.919999999999998,
+    "report_date": "2026-12-21",
+    "price": 903.9000244140625,
+    "diff_pct": -86.39330602041525,
+    "percentile": 13.578274760383385,
     "band": "yellow",
     "direction": "specs crowded SHORT vs. hedgers"
   },
   "Corn": {
-    "report_date": "2026-12-16",
-    "price": 437.75,
-    "diff_pct": -7.021251988793581,
-    "percentile": 24.959999999999997,
+    "report_date": "2026-12-21",
+    "price": 448.75,
+    "diff_pct": -8.199880080953394,
+    "percentile": 23.322683706070286,
     "band": "yellow",
     "direction": "specs crowded SHORT vs. hedgers"
   },
   "Wheat": {
-    "report_date": "2026-12-16",
-    "price": 546.25,
-    "diff_pct": -27.50416377396949,
-    "percentile": 5.76,
+    "report_date": "2026-12-21",
+    "price": 557.5,
+    "diff_pct": -27.427074715550358,
+    "percentile": 5.9105431309904155,
     "band": "red",
     "direction": "specs crowded SHORT vs. hedgers"
   },
   "Soybeans": {
-    "report_date": "2026-12-16",
-    "price": 1242.0,
-    "diff_pct": 26.289135771165483,
-    "percentile": 63.04,
+    "report_date": "2026-12-21",
+    "price": 1295.25,
+    "diff_pct": 27.94902775928979,
+    "percentile": 65.17571884984025,
     "band": "green",
     "direction": "specs near their usual positioning"
   }
